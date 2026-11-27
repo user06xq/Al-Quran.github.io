@@ -16,7 +16,7 @@
         body {
             font-family: Georgia, serif;
             background-color: #f5f0e5;
-            color: #26351f;
+            color: #000000;
         }
 
         header {
@@ -24,12 +24,18 @@
             color: white;
             text-align: center;
             padding: 35px 20px;
-            border-radius: 0 0 25px 25px;
+            margin: 35px 25px 0;
+            border-radius: 20px;
         }
 
         header h1 {
             font-size: 32px;
             margin-bottom: 12px;
+        }
+
+        header h2 {
+            font-size: 22px;
+            margin-bottom: 10px;
         }
 
         header p {
@@ -38,13 +44,13 @@
 
         main {
             text-align: center;
-            padding: 85px 20px;
+            padding: 65px 20px;
         }
 
         .bismillah {
             font-size: 30px;
             margin-bottom: 30px;
-            color: #71813b;
+            color: black;
         }
 
         h2 {
@@ -57,6 +63,11 @@
             line-height: 1.8;
             max-width: 550px;
             margin: 0 auto 30px;
+        }
+
+        .description .intro {
+            display: block;
+            margin-bottom: 8px;
         }
 
         .button {
@@ -75,9 +86,32 @@
             background-color: #53652c;
         }
 
+        .quran-facts {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 45px;
+            margin: 75px auto 0;
+            padding: 25px 15px;
+            max-width: 650px;
+            border-top: 1px solid #c5a45c;
+            border-bottom: 1px solid #c5a45c;
+        }
+
+        .fact-number {
+            font-size: 30px;
+            color: #71813b;
+            margin-bottom: 8px;
+        }
+
+        .fact-label {
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
         .verse {
             max-width: 600px;
-            margin: 30px auto 0;
+            margin: 65px auto 0;
             padding: 25px;
             background-color: #e8dcc0;
             border: 1px solid #c5a45c;
@@ -100,6 +134,24 @@
             color: #71813b;
             font-size: 13px;
         }
+
+        @media (max-width: 500px) {
+            header {
+                margin: 20px 12px 0;
+            }
+
+            .quran-facts {
+                gap: 20px;
+            }
+
+            .fact-number {
+                font-size: 25px;
+            }
+
+            .fact-label {
+                font-size: 12px;
+            }
+        }
     </style>
 </head>
 
@@ -107,8 +159,8 @@
 
     <header>
         <h1>السلام عليكم</h1>
-        <h2 style="font-size: 22px;">As-salāmu ʿalaykum</h2>
-        <p>Friede sei mit euch.</p>
+        <h2>As-salāmu ʿalaykum</h2>
+        <p>„Friede sei mit euch.“</p>
     </header>
 
     <main>
@@ -120,16 +172,36 @@
         <h2>Willkommen bei Al-Quran</h2>
 
         <p class="description">
-            Entdecke den Islam.
+            <span class="intro">„Entdecke den Islam.“</span>
             Lies den Quran, lerne und stärke
             deine Verbindung zu Allah.
         </p>
 
         <a href="suren.html" class="button">
-            Quran entdecken →
+            Quran entdecken
         </a>
 
+        <section class="quran-facts">
+
+            <div>
+                <div class="fact-number">114</div>
+                <div class="fact-label">Suren</div>
+            </div>
+
+            <div>
+                <div class="fact-number">30</div>
+                <div class="fact-label">Juz</div>
+            </div>
+
+            <div>
+                <div class="fact-number">6.236</div>
+                <div class="fact-label">Ayat</div>
+            </div>
+
+        </section>
+
         <div class="verse">
+
             <div class="arabic">
                 وَقُل رَّبِّ زِدْنِي عِلْمًا
             </div>
@@ -141,6 +213,7 @@
             <p>
                 Quran – Sure Taha, Vers 114
             </p>
+
         </div>
 
     </main>
