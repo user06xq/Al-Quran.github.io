@@ -1,322 +1,236 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Die 114 Suren | Al-Quran</title>
+<title>Die 114 Suren | Al-Quran</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        body {
-            font-family: Georgia, serif;
-            background-color: #F5F0E5;
-            color: black;
-        }
+body {
+    font-family: Georgia, serif;
+    background-color: #F5F0E5;
+    color: black;
+}
 
-        /* Überschrift */
+/* Überschrift */
 
-        header {
-            background-color: #71813b;
-            width: 100%;
-            padding: 35px 7%;
-        }
+header {
+    background-color: #71813b;
+    width: 100%;
+    padding: 45px 7%;
+}
 
-        header h1 {
-            font-size: 30px;
-            font-weight: normal;
-        }
+header h1 {
+    font-size: 34px;
+    font-weight: normal;
+}
 
-        /* Hauptbereich */
+/* Hauptbereich */
 
-        main {
-            max-width: 1150px;
-            margin: 35px auto;
-            padding: 0 25px;
-        }
+main {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 0 25px;
+}
 
-        .intro {
-            margin-bottom: 20px;
-            line-height: 1.8;
-            font-size: 15px;
-        }
+/* Einleitung */
 
-        /* Lernmethoden */
+.intro {
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 1.8;
+    font-size: 17px;
+}
 
-        .methods {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            margin-bottom: 45px;
-        }
+.methods-intro {
+    margin-top: 22px;
+}
 
-        .method {
-            background-color: #D8C3A5;
-            border: 1px solid #C5A45C;
-            border-radius: 13px;
-            padding: 15px 20px;
-            font-size: 14px;
-            line-height: 1.7;
-        }
+/* Lernmethoden */
 
-        .method h3 {
-            font-size: 15px;
-            margin-bottom: 5px;
-        }
+.methods {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 850px;
+    margin: 0 auto 65px;
+}
 
-        /* Surenübersicht */
+.method {
+    background-color: #D8C3A5;
+    border: 1px solid #C5A45C;
+    border-radius: 13px;
+    padding: 15px 20px;
+    font-size: 14px;
+    line-height: 1.7;
+}
 
-        .surah-heading {
-            font-size: 24px;
-            margin-bottom: 20px;
-        }
+.method h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
 
-        .surah-grid {
-            display: grid;
-            grid-template-columns: repeat(6, 1fr);
-            gap: 9px;
-        }
+/* Surenübersicht */
 
-        .surah {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 43px;
-            background-color: #4B3621;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-            border: 1px solid #292016;
-            font-size: 13px;
-            text-align: center;
-            padding: 8px 4px;
-            transition: 0.25s;
-        }
+.surah-heading {
+    font-size: 27px;
+    margin-bottom: 27px;
+}
 
-        .surah:hover {
-            background-color: #71813b;
-            transform: translateY(-2px);
-        }
+.surah-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 13px;
+}
 
-        footer {
-            text-align: center;
-            padding: 35px;
-            color: #71813b;
-            font-size: 13px;
-        }
+.surah {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 43px;
+    background-color: #4B3621;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #292016;
+    font-size: 13px;
+    text-align: center;
+    padding: 8px 4px;
+    transition: 0.25s;
+}
 
-        @media (max-width: 750px) {
-            .surah-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
+.surah:hover {
+    background-color: #71813b;
+    transform: translateY(-2px);
+}
 
-        @media (max-width: 400px) {
-            .surah-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
+footer {
+    text-align: center;
+    padding: 35px;
+    color: #71813b;
+    font-size: 13px;
+}
 
-    </style>
+/* Smartphone */
+
+@media (max-width: 750px) {
+    .surah-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 400px) {
+    .surah-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>Die 114 Suren</h1>
-    </header>
+<header>
+    <h1>Die 114 Suren</h1>
+</header>
 
-    <main>
+<main>
 
-        <div class="intro">
-            Du möchtest leichter, schnell und langfristig auswendig lernen?
+    <div class="intro">
+        <p>Du möchtest leichter, schnell und langfristig auswendig lernen?</p>
+        <p class="methods-intro">Hier sind meine 3 Methoden:</p>
+    </div>
 
-            <br>
-            Hier sind meine 3 Methoden:
+    <section class="methods">
+
+        <div class="method">
+            <h3>1. Die 5-5-5-Methode</h3>
+            — Lies einen Vers 5-mal und schau dabei in den Quran.<br>
+            — Lies denselben Vers 5-mal ohne hinzuschauen.<br>
+            — Wiederhole ihn weitere 5-mal, bis du ihn sicher kannst.<br>
+            — Lerne anschließend den nächsten Vers.<br>
+            — Verbinde beide Verse miteinander und wiederhole sie gemeinsam.
         </div>
 
-        <section class="methods">
+        <div class="method">
+            <h3>2. Jeden Tag zur gleichen Zeit lernen</h3>
+            Nach Fajr: 15–20 Minuten neue Verse lernen.<br>
+            Nach Asr: 10 Minuten Wiederholung.<br>
+            Vor dem Schlafen: 5–10 Minuten alles wiederholen, was du gelernt hast.
+        </div>
 
-            <div class="method">
-                <h3>1. Die 5-5-5-Methode</h3>
-                — Lies einen Vers 5-mal und schau dabei in den Quran.<br>
-                — Lies denselben Vers 5-mal ohne hinzuschauen.<br>
-                — Wiederhole ihn weitere 5-mal, bis du ihn sicher kannst.<br>
-                — Lerne anschließend den nächsten Vers.<br>
-                — Verbinde beide Verse miteinander und wiederhole sie gemeinsam.
-            </div>
+        <div class="method">
+            <h3>3. Immer denselben Quran hören</h3>
+            Meine Lieblingsrezitatoren:
+            <br>
+            • Mishary Rashid Alafasy<br>
+            • Muhammad Al-Luhaidan<br>
+            • Yasser Al-Dosari
+        </div>
 
-            <div class="method">
-                <h3>2. Jeden Tag zur gleichen Zeit lernen</h3>
-                Nach Fajr: 15–20 Minuten neue Verse lernen.<br>
-                Nach Asr: 10 Minuten Wiederholung.<br>
-                Vor dem Schlafen: 5–10 Minuten alles wiederholen, was du gelernt hast.
-            </div>
+    </section>
 
-            <div class="method">
-                <h3>3. Immer denselben Quran hören</h3>
-                Meine Lieblingsrezitatoren:
-                <br>
-                • Mishary Rashid Alafasy<br>
-                • Muhammad Al-Luhaidan<br>
-                • Yasser Al-Dosari
-            </div>
+    <h2 class="surah-heading">Alle Suren des Quran</h2>
 
-        </section>
+    <section class="surah-grid" id="surahGrid"></section>
 
-        <h2 class="surah-heading">Alle Suren des Quran</h2>
+</main>
 
-        <section class="surah-grid" id="surahGrid">
+<footer>
+    © 2026 Al-Quran
+</footer>
 
-        </section>
+<script>
 
-    </main>
+const surahs = [
+"Al-Fatiha","Al-Baqara","Al-Imran","An-Nisa","Al-Ma'ida",
+"Al-An'am","Al-A'raf","Al-Anfal","At-Tawba","Yunus",
+"Hud","Yusuf","Ar-Ra'd","Ibrahim","Al-Hijr","An-Nahl",
+"Al-Isra","Al-Kahf","Maryam","Ta-Ha","Al-Anbiya",
+"Al-Hajj","Al-Mu'minun","An-Nur","Al-Furqan",
+"Ash-Shu'ara","An-Naml","Al-Qasas","Al-Ankabut",
+"Ar-Rum","Luqman","As-Sajda","Al-Ahzab","Saba",
+"Fatir","Ya-Sin","As-Saffat","Sad","Az-Zumar",
+"Ghafir","Fussilat","Ash-Shura","Az-Zukhruf",
+"Ad-Dukhan","Al-Jathiya","Al-Ahqaf","Muhammad",
+"Al-Fath","Al-Hujurat","Qaf","Adh-Dhariyat","At-Tur",
+"An-Najm","Al-Qamar","Ar-Rahman","Al-Waqia",
+"Al-Hadid","Al-Mujadila","Al-Hashr","Al-Mumtahana",
+"As-Saff","Al-Jumu'a","Al-Munafiqun","At-Taghabun",
+"At-Talaq","At-Tahrim","Al-Mulk","Al-Qalam",
+"Al-Haqqa","Al-Ma'arij","Nuh","Al-Jinn",
+"Al-Muzzammil","Al-Muddaththir","Al-Qiyama",
+"Al-Insan","Al-Mursalat","An-Naba","An-Nazi'at",
+"Abasa","At-Takwir","Al-Infitar","Al-Mutaffifin",
+"Al-Inshiqaq","Al-Buruj","At-Tariq","Al-A'la",
+"Al-Ghashiya","Al-Fajr","Al-Balad","Ash-Shams",
+"Al-Layl","Ad-Duha","Ash-Sharh","At-Tin",
+"Al-Alaq","Al-Qadr","Al-Bayyina","Az-Zalzala",
+"Al-Adiyat","Al-Qaria","At-Takathur","Al-Asr",
+"Al-Humaza","Al-Fil","Quraysh","Al-Ma'un",
+"Al-Kawthar","Al-Kafirun","An-Nasr","Al-Masad",
+"Al-Ikhlas","Al-Falaq","An-Nas"
+];
 
-    <footer>
-        © 2026 Al-Quran
-    </footer>
+const grid = document.getElementById("surahGrid");
 
-    <script>
+surahs.forEach((name, index) => {
+    const link = document.createElement("a");
 
-        const surahs = [
-            "Al-Fatiha",
-            "Al-Baqara",
-            "Al-Imran",
-            "An-Nisa",
-            "Al-Ma'ida",
-            "Al-An'am",
-            "Al-A'raf",
-            "Al-Anfal",
-            "At-Tawba",
-            "Yunus",
-            "Hud",
-            "Yusuf",
-            "Ar-Ra'd",
-            "Ibrahim",
-            "Al-Hijr",
-            "An-Nahl",
-            "Al-Isra",
-            "Al-Kahf",
-            "Maryam",
-            "Ta-Ha",
-            "Al-Anbiya",
-            "Al-Hajj",
-            "Al-Mu'minun",
-            "An-Nur",
-            "Al-Furqan",
-            "Ash-Shu'ara",
-            "An-Naml",
-            "Al-Qasas",
-            "Al-Ankabut",
-            "Ar-Rum",
-            "Luqman",
-            "As-Sajda",
-            "Al-Ahzab",
-            "Saba",
-            "Fatir",
-            "Ya-Sin",
-            "As-Saffat",
-            "Sad",
-            "Az-Zumar",
-            "Ghafir",
-            "Fussilat",
-            "Ash-Shura",
-            "Az-Zukhruf",
-            "Ad-Dukhan",
-            "Al-Jathiya",
-            "Al-Ahqaf",
-            "Muhammad",
-            "Al-Fath",
-            "Al-Hujurat",
-            "Qaf",
-            "Adh-Dhariyat",
-            "At-Tur",
-            "An-Najm",
-            "Al-Qamar",
-            "Ar-Rahman",
-            "Al-Waqia",
-            "Al-Hadid",
-            "Al-Mujadila",
-            "Al-Hashr",
-            "Al-Mumtahana",
-            "As-Saff",
-            "Al-Jumu'a",
-            "Al-Munafiqun",
-            "At-Taghabun",
-            "At-Talaq",
-            "At-Tahrim",
-            "Al-Mulk",
-            "Al-Qalam",
-            "Al-Haqqa",
-            "Al-Ma'arij",
-            "Nuh",
-            "Al-Jinn",
-            "Al-Muzzammil",
-            "Al-Muddaththir",
-            "Al-Qiyama",
-            "Al-Insan",
-            "Al-Mursalat",
-            "An-Naba",
-            "An-Nazi'at",
-            "Abasa",
-            "At-Takwir",
-            "Al-Infitar",
-            "Al-Mutaffifin",
-            "Al-Inshiqaq",
-            "Al-Buruj",
-            "At-Tariq",
-            "Al-A'la",
-            "Al-Ghashiya",
-            "Al-Fajr",
-            "Al-Balad",
-            "Ash-Shams",
-            "Al-Layl",
-            "Ad-Duha",
-            "Ash-Sharh",
-            "At-Tin",
-            "Al-Alaq",
-            "Al-Qadr",
-            "Al-Bayyina",
-            "Az-Zalzala",
-            "Al-Adiyat",
-            "Al-Qaria",
-            "At-Takathur",
-            "Al-Asr",
-            "Al-Humaza",
-            "Al-Fil",
-            "Quraysh",
-            "Al-Ma'un",
-            "Al-Kawthar",
-            "Al-Kafirun",
-            "An-Nasr",
-            "Al-Masad",
-            "Al-Ikhlas",
-            "Al-Falaq",
-            "An-Nas"
-        ];
+    link.className = "surah";
+    link.href = "surah.html?surah=" + (index + 1);
+    link.textContent = (index + 1) + ". " + name;
 
-        const grid = document.getElementById("surahGrid");
+    grid.appendChild(link);
+});
 
-        surahs.forEach((name, index) => {
-
-            const link = document.createElement("a");
-
-            link.className = "surah";
-
-            link.href = "surah.html?surah=" + (index + 1);
-
-            link.textContent = (index + 1) + ". " + name;
-
-            grid.appendChild(link);
-
-        });
-
-    </script>
+</script>
 
 </body>
 </html>
