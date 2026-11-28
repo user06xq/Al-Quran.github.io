@@ -443,10 +443,101 @@ header p {
 const params = new URLSearchParams(window.location.search);
 const surahNumber = params.get("surah");
 
-if (surahNumber !== "1") {
+<script>
+
+const params = new URLSearchParams(window.location.search);
+const surahNumber = params.get("surah");
+
+if (surahNumber === "2") {
+
+    document.getElementById("surahContent").innerHTML = `
+        <header>
+            <h1>Al-Baqara</h1>
+            <p>Die Kuh · Sure 2 · 286 Verse</p>
+        </header>
+
+        <main class="container">
+            <div id="loading" style="text-align:center; padding:40px;">
+                Quran-Text wird geladen ...
+            </div>
+
+            <div id="verses"></div>
+
+            <a href="suren.html" class="back">
+                ← Zurück zu den 114 Suren
+            </a>
+        </main>
+    `;
+
+    async function loadSurah() {
+
+        try {
+
+            const response = await fetch(
+                "https://api.alquran.cloud/v1/surah/2/editions/quran-uthmani,de.bubenheim"
+            );
+
+            if (!response.ok) {
+                throw new Error("Daten konnten nicht geladen werden.");
+            }
+
+            const result = await response.json();
+
+            const arabic = result.data[0];
+            const german = result.data[1];
+
+            if (
+                arabic.numberOfAyahs !== 286 ||
+                german.numberOfAyahs !== 286 ||
+                arabic.ayahs.length !== german.ayahs.length
+            ) {
+                throw new Error("Die Versanzahl stimmt nicht überein.");
+            }
+
+            let html = "";
+
+            for (let i = 0; i < arabic.ayahs.length; i++) {
+
+                html += `
+                    <section class="verse">
+
+                        <div class="verse-number">
+                            Aya ${i + 1}
+                        </div>
+
+                        <div class="arabic">
+                            ${arabic.ayahs[i].text}
+                        </div>
+
+                        <div class="translation">
+                            ${german.ayahs[i].text}
+                        </div>
+
+                    </section>
+                `;
+
+            }
+
+            document.getElementById("loading").style.display = "none";
+
+            document.getElementById("verses").innerHTML = html;
+
+        } catch (error) {
+
+            document.getElementById("loading").innerHTML =
+                "Der Quran-Text konnte nicht geladen werden. Bitte versuche es später erneut.";
+
+            console.error(error);
+
+        }
+
+    }
+
+    loadSurah();
+
+} else if (surahNumber !== "1") {
 
     document.getElementById("surahContent").style.display = "none";
-
     document.getElementById("errorPage").style.display = "flex";
 
     document.title = "404 | Sure noch nicht verfügbar";
