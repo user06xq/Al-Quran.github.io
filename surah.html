@@ -1,3 +1,6 @@
+**Unser neuer vollständiger Code für `surah.html`**
+
+```html
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -20,7 +23,7 @@ body {
     color: #39372E;
 }
 
-/* Kopfbereich */
+/* TITELBEREICH */
 
 header {
     background-color: #71813B;
@@ -40,7 +43,7 @@ header p {
     opacity: 0.9;
 }
 
-/* Hauptbereich */
+/* HAUPTBEREICH */
 
 .container {
     max-width: 900px;
@@ -48,7 +51,7 @@ header p {
     padding: 0 25px;
 }
 
-/* Einleitung */
+/* ERSTE ERKLÄRUNG */
 
 .intro {
     line-height: 1.8;
@@ -62,14 +65,14 @@ header p {
     color: #71813B;
 }
 
-/* Zweiter Erklärungstext */
+/* ZWEITE ERKLÄRUNG */
 
 .info-box {
     background-color: #F5F0E6;
     border: 1px solid #D5C9AE;
     border-radius: 18px;
     padding: 25px;
-    margin: 0 0 75px 0;
+    margin-bottom: 75px;
     line-height: 1.8;
     box-shadow: 0 4px 12px rgba(0,0,0,0.04);
 }
@@ -80,7 +83,11 @@ header p {
     margin-bottom: 12px;
 }
 
-/* Basmala */
+.info-box p + p {
+    margin-top: 15px;
+}
+
+/* BASMALA */
 
 .bismillah {
     text-align: center;
@@ -91,7 +98,7 @@ header p {
     direction: rtl;
 }
 
-/* Verse */
+/* EINZELNE VERSE */
 
 .verse {
     background-color: #FAF7F0;
@@ -129,7 +136,7 @@ header p {
     line-height: 1.8;
 }
 
-/* Zurück-Button */
+/* ZURÜCK */
 
 .back {
     display: block;
@@ -144,7 +151,7 @@ header p {
     text-decoration: underline;
 }
 
-/* Handy-Ansicht */
+/* HANDY */
 
 @media (max-width: 600px) {
 
@@ -178,28 +185,33 @@ header p {
 
 <header>
     <h1>Surah Al-Fatiha</h1>
-    <p>سورة الفاتحة · Die Eröffnende</p>
+    <p>Die Eröffnende</p>
 </header>
 
 <main class="container">
 
-    <!-- Erste Erklärung -->
+    <!-- ERSTE ERKLÄRUNG -->
 
     <section class="intro">
 
         <h2>Über die Sure Al-Fatiha</h2>
 
         <p>
-        Al-Fatiha bedeutet Anfang einer Sache, Einleitung oder Vorwort.
-        Sie eröffnet nicht nur den Quran, sondern wird auch im Gebet
-        (Salah) am Anfang jeder Rak'ah rezitiert. Sie gehört zu den
-        wichtigsten Suren des Quran und wird im Gebet rezitiert.
+        Anfang einer Sache, Einleitung oder Vorwort. Eröffnet nicht nur den Quran,
+        sondern wird auch im Gebet (Salah) am Anfang jeder Rak'a rezitiert.
+        Ohne die Al-Fatiha ist das Gebet ungültig. Die größte Sura im Quran,
+        wie vom Propheten Muhammad (s.a.v.) erklärt wurde. Eine Tür im Himmel
+        wurde speziell für diese Sura geöffnet, von der es besonderen Engeln
+        (Gabriel) herabkam und offenbarte, dass die Übersetzung der Sura Al-Fatiha
+        einzigartig und besonders ist, da sie keinem anderen Propheten zuvor
+        gegeben wurde. Außerdem bittet derjenige, der die Sura rezitiert,
+        Allah um Hilfe und darum, auf den rechten Weg geleitet zu werden.
         </p>
 
     </section>
 
 
-    <!-- Zweite Erklärung -->
+    <!-- ZWEITE ERKLÄRUNG -->
 
     <section class="info-box">
 
@@ -207,28 +219,32 @@ header p {
 
         <p>
         Al-Fatiha ist vom arabischen Wort „Eröffnung“ oder „Beginn“.
-        Da der Quran mit Al-Fatiha beginnt, wird sie als die
-        Eröffnende bezeichnet. Genauso auch die Eröffnende unseres
-        Gebetes, denn wir rezitieren bei jedem Anfang von einem
-        Rakaat die Sure Al-Fatiha. Es wird auch als die Eröffnung
-        des Verständnisses und der Bedeutung des Qurans selbst
-        verstanden.
+        Da der Quran mit Al-Fatiha beginnt, wird sie als die Eröffnende
+        bezeichnet. Genauso auch die Eröffnende unseres Gebetes, denn
+        wir rezitieren bei jedem Anfang einer Rak'a die Sure Al-Fatiha.
+        Es wird auch als die Eröffnung des Verständnisses und der
+        Bedeutung des Qurans selbst verstanden.
+        </p>
+
+        <p>
+        Die Sure hat nur 7 Verse, aber enthält alle wichtigen Themen:
+        Tawhid, Bittgebet an Allah, die Führung und das Streben nach
+        göttlicher Nähe.
         </p>
 
     </section>
 
 
-    <!-- Bismillah -->
+    <!-- BASMALA -->
 
     <div class="bismillah">
         بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
     </div>
 
 
-    <!-- Aya 1 -->
+    <!-- AYA 1 -->
 
     <section class="verse">
-
         <div class="verse-number">Aya 1</div>
 
         <div class="arabic">
@@ -242,14 +258,12 @@ header p {
         <div class="translation">
         Im Namen Allahs, des Allerbarmers, des Barmherzigen.
         </div>
-
     </section>
 
 
-    <!-- Aya 2 -->
+    <!-- AYA 2 -->
 
     <section class="verse">
-
         <div class="verse-number">Aya 2</div>
 
         <div class="arabic">
@@ -263,14 +277,12 @@ header p {
         <div class="translation">
         Alles Lob gehört Allah, dem Herrn der Welten.
         </div>
-
     </section>
 
 
-    <!-- Aya 3 -->
+    <!-- AYA 3 -->
 
     <section class="verse">
-
         <div class="verse-number">Aya 3</div>
 
         <div class="arabic">
@@ -284,14 +296,12 @@ header p {
         <div class="translation">
         Dem Allerbarmer, dem Barmherzigen.
         </div>
-
     </section>
 
 
-    <!-- Aya 4 -->
+    <!-- AYA 4 -->
 
     <section class="verse">
-
         <div class="verse-number">Aya 4</div>
 
         <div class="arabic">
@@ -305,14 +315,12 @@ header p {
         <div class="translation">
         Dem Herrscher am Tag des Gerichts.
         </div>
-
     </section>
 
 
-    <!-- Aya 5 -->
+    <!-- AYA 5 -->
 
     <section class="verse">
-
         <div class="verse-number">Aya 5</div>
 
         <div class="arabic">
@@ -326,14 +334,12 @@ header p {
         <div class="translation">
         Dir allein dienen wir, und Dich allein bitten wir um Hilfe.
         </div>
-
     </section>
 
 
-    <!-- Aya 6 -->
+    <!-- AYA 6 -->
 
     <section class="verse">
-
         <div class="verse-number">Aya 6</div>
 
         <div class="arabic">
@@ -347,14 +353,12 @@ header p {
         <div class="translation">
         Leite uns den geraden Weg.
         </div>
-
     </section>
 
 
-    <!-- Aya 7 -->
+    <!-- AYA 7 -->
 
     <section class="verse">
-
         <div class="verse-number">Aya 7</div>
 
         <div class="arabic">
@@ -373,7 +377,6 @@ header p {
         nicht derjenigen, die (Deinen) Zorn erregt haben,
         und nicht der Irregehenden.
         </div>
-
     </section>
 
 
@@ -385,3 +388,4 @@ header p {
 
 </body>
 </html>
+```
